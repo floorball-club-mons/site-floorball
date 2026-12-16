@@ -1,0 +1,4 @@
+# Empêche l'indexation par les moteurs de recherche (équivalent de public/_headers pour Apache)
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex"
+</IfModule>
